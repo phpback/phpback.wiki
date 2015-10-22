@@ -11,7 +11,9 @@ If you have problems with your installation, please [contact us](http://www.phpb
 ##### Error #1: Config file could not be created
 > This error means that PHPBack tried to create a database configuration file and it couldn't. Probably there is no permission (chmod 0777) to write inside `application/config/` folder.
 
-> If you don't want to change the permissions, you can manually create a file called `database.php` inside `application/config/`
+> It can be fixed by changes the permissions to chmod 0777 to the config folder.
+
+> If you don't want to change the permissions or it didn't work, you can manually create a file called `database.php` inside `application/config/`
 
 	<?php $active_group = 'default';
 	$active_record = TRUE;
